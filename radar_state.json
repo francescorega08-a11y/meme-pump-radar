@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:04:57.107945+00:00",
+  "updated_at": "2026-12-04T13:48:05.435637+00:00",
   "pairs": {
     "c3hbhdcl3rwkjsc1dmfz4d3tcvg7zmwqntguftwsemp7": {
       "symbol": "MSFT",
@@ -1876,104 +1876,6 @@
     "8ujpqxxnnwvrohu2oce3easzol7pau2uj3fen4zp72us": 1793186777.4773097
   },
   "pair_snapshots": {
-    "4fgdj8s7ri6ncml2hwukrb9wg7b3cqxjmt7kw4akghhh": {
-      "volume_1h_usd": 41682.17,
-      "volume_5m_usd": 41682.17,
-      "transactions_5m": 1067,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:43:04.898688+00:00"
-    },
-    "hkt4axfajswrrfv9ma9abx7m9fu9x9a4nnbbwhi1lmck": {
-      "volume_1h_usd": 1925.38,
-      "volume_5m_usd": 1925.38,
-      "transactions_5m": 30,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:41:04.085016+00:00"
-    },
-    "gtzd7un9zmku9e6bogg9briw4uiibprnsmby1atoz7p7": {
-      "volume_1h_usd": 253113.64,
-      "volume_5m_usd": 10543.09,
-      "transactions_5m": 1102,
-      "liquidity_usd": 40321.52,
-      "updated_at": "2026-11-02T21:28:29.032624+00:00"
-    },
-    "5khwfq83fflxsskdsculwekcztyrjnsbkp69cgwcbfc1": {
-      "volume_1h_usd": 59405.35,
-      "volume_5m_usd": 3016.13,
-      "transactions_5m": 96,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:49:02.406632+00:00"
-    },
-    "4n8bbr3scxeagluzlwyalfnh1q4nwma3pgt2cmqcujsj": {
-      "volume_1h_usd": 6029.28,
-      "volume_5m_usd": 6029.28,
-      "transactions_5m": 223,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:43:05.077969+00:00"
-    },
-    "cq4zywwxanrgex6u6qeqpagrmmtwjlucleamx88jkt7u": {
-      "volume_1h_usd": 582.33,
-      "volume_5m_usd": 178.37,
-      "transactions_5m": 2,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:48:51.921215+00:00"
-    },
-    "gximpspxr3uzhfmm4gsaeb6gwn9r4wqpxrkv7pk3xcsy": {
-      "volume_1h_usd": 429.74,
-      "volume_5m_usd": 420.78,
-      "transactions_5m": 4,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:46:55.951168+00:00"
-    },
-    "662zvdycuqj8jkdbiov924odgavutfm8bddvigeyjbz4": {
-      "volume_1h_usd": 1416.47,
-      "volume_5m_usd": 1416.47,
-      "transactions_5m": 192,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:48:54.918683+00:00"
-    },
-    "763hgnfbsjwhynajonucfdasjtvm3u3hk7plgy63pmiu": {
-      "volume_1h_usd": 0.0,
-      "volume_5m_usd": 0.0,
-      "transactions_5m": 1,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:51:12.233369+00:00"
-    },
-    "edygbmttpscf8m8txfurppnkeagdqfsdsmwnvs4occh9": {
-      "volume_1h_usd": 13746.63,
-      "volume_5m_usd": 13746.63,
-      "transactions_5m": 324,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:52:46.896660+00:00"
-    },
-    "6lit1koodajyiisq5xtp1dv8m6csneovglxvbhponwus": {
-      "volume_1h_usd": 10037.82,
-      "volume_5m_usd": 10037.82,
-      "transactions_5m": 153,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:52:47.121653+00:00"
-    },
-    "d9gpd3d14i8hicqozpkpuwjettbudccjw7g1aanz2qqc": {
-      "volume_1h_usd": 4905.72,
-      "volume_5m_usd": 4905.72,
-      "transactions_5m": 40,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:52:47.908370+00:00"
-    },
-    "fywiafackfm94hodpeytvdteenwatv35kzzt9i8dmmxc": {
-      "volume_1h_usd": 83007.17,
-      "volume_5m_usd": 58837.08,
-      "transactions_5m": 860,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:59:01.243789+00:00"
-    },
-    "9wj1aer2ome8osn6vjxhgzkcws8kjtr31yfwsaxmhowv": {
-      "volume_1h_usd": 901.08,
-      "volume_5m_usd": 901.08,
-      "transactions_5m": 309,
-      "liquidity_usd": 0.0,
-      "updated_at": "2026-11-02T20:56:46.011754+00:00"
-    },
     "e6awwc5tzshqa1d3v6wkwsmyoks9hgkphpnuungtkaxt": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
@@ -5766,7 +5668,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:56.745293+00:00"
+      "updated_at": "2026-12-04T13:48:04.925336+00:00"
     },
     "gm6txhqr9jdfmwkstwqjv68jgjzetgairywgnaohiqd2": {
       "volume_1h_usd": 0.0,
@@ -10953,7 +10855,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-01T06:11:49.679544+00:00"
+      "updated_at": "2026-12-04T13:48:03.846856+00:00"
     },
     "6lhvbsmbi1vaq9iktg6vkhkjvsch2a1fysftbsplstvp": {
       "volume_1h_usd": 413.47,
@@ -12230,18 +12132,18 @@
       "updated_at": "2026-11-04T16:11:13.387875+00:00"
     },
     "9kfaag7zkrnmxyeuq2ymjkznsvbeaisrmpjz1mdiv7ny": {
-      "volume_1h_usd": 0.31,
+      "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 18030742.73,
-      "updated_at": "2026-12-04T03:04:22.014811+00:00"
+      "updated_at": "2026-12-04T13:47:06.586130+00:00"
     },
     "q2sphpduwfmg7m7wwrqklrn619caucfrsmhvjffodsp": {
-      "volume_1h_usd": 28559.2,
-      "volume_5m_usd": 414.23,
-      "transactions_5m": 6,
-      "liquidity_usd": 2408392.72,
-      "updated_at": "2026-12-04T03:04:22.179616+00:00"
+      "volume_1h_usd": 36951.43,
+      "volume_5m_usd": 1998.26,
+      "transactions_5m": 33,
+      "liquidity_usd": 2420840.84,
+      "updated_at": "2026-12-04T13:47:06.753656+00:00"
     },
     "g4iwc3xfgmuguuz5e9vgsyvjyq3c2ybp8fccsmcmmx16": {
       "volume_1h_usd": 1454.72,
@@ -12279,32 +12181,32 @@
       "updated_at": "2026-11-05T15:13:22.341336+00:00"
     },
     "hsqgweh3ib6w59rbh5n1jxmi8vxfbqkejxozl6pgfcgb": {
-      "volume_1h_usd": 2558.25,
-      "volume_5m_usd": 0.0,
-      "transactions_5m": 0,
-      "liquidity_usd": 385528.47,
-      "updated_at": "2026-12-04T03:04:22.400637+00:00"
+      "volume_1h_usd": 4770.13,
+      "volume_5m_usd": 392.88,
+      "transactions_5m": 7,
+      "liquidity_usd": 388625.93,
+      "updated_at": "2026-12-04T13:47:07.023288+00:00"
     },
     "j28smrhedlyhpzcjlvhexsimifedswfhobhpeqryhdjl": {
-      "volume_1h_usd": 96.76,
-      "volume_5m_usd": 0.0,
-      "transactions_5m": 0,
-      "liquidity_usd": 295803.21,
-      "updated_at": "2026-12-04T03:04:22.633530+00:00"
+      "volume_1h_usd": 36.4,
+      "volume_5m_usd": 1.15,
+      "transactions_5m": 1,
+      "liquidity_usd": 290843.48,
+      "updated_at": "2026-12-04T13:47:07.274366+00:00"
     },
     "8ztfxjfpfvutef4slsapcfj8gw2dxyua9no2blpq7h7v": {
-      "volume_1h_usd": 20717.56,
-      "volume_5m_usd": 565.81,
-      "transactions_5m": 10,
-      "liquidity_usd": 279671.86,
-      "updated_at": "2026-12-03T01:58:11.265786+00:00"
+      "volume_1h_usd": 14701.41,
+      "volume_5m_usd": 1308.59,
+      "transactions_5m": 13,
+      "liquidity_usd": 245736.52,
+      "updated_at": "2026-12-04T13:47:08.018022+00:00"
     },
     "5zpyutju9ee6jfymdgok7f6s5kczqtc9fomp3uekuya9": {
-      "volume_1h_usd": 4698.78,
-      "volume_5m_usd": 303.72,
-      "transactions_5m": 22,
-      "liquidity_usd": 203197.33,
-      "updated_at": "2026-12-04T03:04:22.873622+00:00"
+      "volume_1h_usd": 14468.81,
+      "volume_5m_usd": 789.03,
+      "transactions_5m": 20,
+      "liquidity_usd": 200258.45,
+      "updated_at": "2026-12-04T13:47:08.184933+00:00"
     },
     "d29pwurtjrj4ndzcnfrbjtaet3hho6ukfdib2z21hrwx": {
       "volume_1h_usd": 10919.73,
@@ -12356,39 +12258,39 @@
       "updated_at": "2026-12-04T03:04:23.062883+00:00"
     },
     "7dnw2mhctqozcduyrbj5lmoefss9tpacdskk4qmstgpm": {
-      "volume_1h_usd": 983.04,
-      "volume_5m_usd": 0.0,
-      "transactions_5m": 0,
-      "liquidity_usd": 174576.24,
-      "updated_at": "2026-12-04T03:04:23.263642+00:00"
+      "volume_1h_usd": 43.96,
+      "volume_5m_usd": 6.42,
+      "transactions_5m": 4,
+      "liquidity_usd": 173072.64,
+      "updated_at": "2026-12-04T13:47:08.416723+00:00"
     },
     "6iep3egqksbzwgzmbcyajtivtvykcgl9bnpbewlr8agq": {
-      "volume_1h_usd": 453.32,
-      "volume_5m_usd": 0.59,
-      "transactions_5m": 1,
-      "liquidity_usd": 89869.34,
-      "updated_at": "2026-12-04T03:04:24.028934+00:00"
+      "volume_1h_usd": 292.86,
+      "volume_5m_usd": 3.05,
+      "transactions_5m": 2,
+      "liquidity_usd": 91438.12,
+      "updated_at": "2026-12-04T13:47:09.255190+00:00"
     },
     "8v79sjmpkrux2emzbs8ukmfdrclabszboc4ej5kowvc5": {
-      "volume_1h_usd": 3911.9,
-      "volume_5m_usd": 514.04,
-      "transactions_5m": 4,
-      "liquidity_usd": 86085.72,
-      "updated_at": "2026-12-03T01:58:13.540582+00:00"
-    },
-    "6sekz73vph5afymqtzav6h5vaqqlz2c8wqecq6mhlqfk": {
-      "volume_1h_usd": 135.45,
+      "volume_1h_usd": 112.22,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 123222.73,
-      "updated_at": "2026-12-04T03:04:23.493048+00:00"
+      "liquidity_usd": 77313.74,
+      "updated_at": "2026-12-04T13:47:09.438849+00:00"
+    },
+    "6sekz73vph5afymqtzav6h5vaqqlz2c8wqecq6mhlqfk": {
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 122574.42,
+      "updated_at": "2026-12-04T13:47:08.642833+00:00"
     },
     "hdt4asuvnjwn1y5mv2r3spxf54hc911anyihu8htmk7z": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 57923.04,
-      "updated_at": "2026-12-03T01:58:13.906256+00:00"
+      "liquidity_usd": 52446.28,
+      "updated_at": "2026-12-04T13:47:09.704548+00:00"
     },
     "fzutaardyjapx7hqniqezzdbony8rt4fxcrakvfjap2r": {
       "volume_1h_usd": 43.61,
@@ -12408,8 +12310,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 30625.58,
-      "updated_at": "2026-12-04T03:04:24.448559+00:00"
+      "liquidity_usd": 30634.79,
+      "updated_at": "2026-12-04T13:47:09.950495+00:00"
     },
     "6sdydzyfzy3bzmhaaw6pugpgjylgh5dr6webnxerux2o": {
       "volume_1h_usd": 1.03,
@@ -12485,29 +12387,29 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 30595.68,
-      "updated_at": "2026-12-03T01:58:14.505978+00:00"
+      "liquidity_usd": 29653.22,
+      "updated_at": "2026-12-04T13:47:10.201501+00:00"
     },
     "52vhd46exavjc1kwhwn9zhhtalycsmj1bjzvzkl8ug6q": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 23738.48,
-      "updated_at": "2026-12-04T03:04:24.805051+00:00"
+      "liquidity_usd": 22972.17,
+      "updated_at": "2026-12-04T13:47:10.477623+00:00"
     },
     "3rzcrvdu4osdjkdmhcykqhu5ef8f8lsy9bdgham8rmva": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 0.09,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 22383.0,
-      "updated_at": "2026-12-03T01:58:15.079115+00:00"
+      "liquidity_usd": 21158.45,
+      "updated_at": "2026-12-04T13:47:11.281701+00:00"
     },
     "5iktvxj3dckq8huws7nxzqjzwkhigwy8josg3rguxk5g": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 19029.11,
-      "updated_at": "2026-12-03T01:58:15.332744+00:00"
+      "liquidity_usd": 18052.33,
+      "updated_at": "2026-12-04T13:47:11.710986+00:00"
     },
     "8lvi23yktg2damhynyboggnflnphrhlkveu2irqvscgg": {
       "volume_1h_usd": 0.0,
@@ -12517,11 +12419,11 @@
       "updated_at": "2026-12-02T02:51:16.581619+00:00"
     },
     "j61fedaj3uyyl7gfueojn7e2koyz6th88t6wpc5n2hjw": {
-      "volume_1h_usd": 0.05,
+      "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 15638.71,
-      "updated_at": "2026-12-03T01:58:16.093282+00:00"
+      "liquidity_usd": 14833.59,
+      "updated_at": "2026-12-04T13:47:13.217588+00:00"
     },
     "at1staufzcjwysxfacrdwo5adnc2qyj2dmbusrnk7bxb": {
       "volume_1h_usd": 0.0,
@@ -12535,14 +12437,14 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 13572.36,
-      "updated_at": "2026-12-04T03:04:25.361951+00:00"
+      "updated_at": "2026-12-04T13:47:13.986079+00:00"
     },
     "9hr6nxw5wsffxnqnqxwzyhrw81uz3ppb7rf9j3i9nmt1": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 9148.88,
-      "updated_at": "2026-12-04T03:04:25.985219+00:00"
+      "liquidity_usd": 8992.98,
+      "updated_at": "2026-12-04T13:47:15.061755+00:00"
     },
     "7uqnr3qvet7gcvba4bbpwevfap4l3sttrjhxdugygq41": {
       "volume_1h_usd": 254.13,
@@ -12590,8 +12492,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 5100.91,
-      "updated_at": "2026-12-04T03:04:26.637859+00:00"
+      "liquidity_usd": 5261.78,
+      "updated_at": "2026-12-04T13:47:16.004667+00:00"
     },
     "2gozbecqiv7oqgd5fwcjhcgwhj2v81qbndz5uduakn7r": {
       "volume_1h_usd": 0.0,
@@ -12734,18 +12636,18 @@
       "updated_at": "2026-11-16T14:11:23.048812+00:00"
     },
     "98ywyqybg1ua8mhok37tps4jnowdbsynkcfyvbqgrq14": {
-      "volume_1h_usd": 0.35,
+      "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 743.09,
-      "updated_at": "2026-12-04T03:04:30.117492+00:00"
+      "liquidity_usd": 718.79,
+      "updated_at": "2026-12-04T13:47:21.193195+00:00"
     },
     "d1koh7phukwrqf6yu83l5p28llk2erfij5rcwfwtug8n": {
-      "volume_1h_usd": 0.79,
+      "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 740.55,
-      "updated_at": "2026-12-04T03:04:30.352260+00:00"
+      "liquidity_usd": 701.54,
+      "updated_at": "2026-12-04T13:47:21.467111+00:00"
     },
     "3isakqat6d9fqhq75ge5ndivmbaute61fmy8crxueraw": {
       "volume_1h_usd": 2249.42,
@@ -12769,25 +12671,25 @@
       "updated_at": "2026-11-04T16:47:11.864280+00:00"
     },
     "7sls5vdmdokduqc5vxsy9usfkaisjv82jv5urvv6gnpa": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 0.42,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 1143.66,
-      "updated_at": "2026-12-04T03:04:29.902754+00:00"
+      "liquidity_usd": 1103.42,
+      "updated_at": "2026-12-04T13:47:20.767723+00:00"
     },
     "3w62iak7ly1lcurakrsvdbbwfaszkoytqt8apkntopyc": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 392.82,
-      "updated_at": "2026-12-04T03:04:30.590176+00:00"
+      "updated_at": "2026-12-04T13:47:21.713532+00:00"
     },
     "hwn3kxk4ppktrpzddp5u8moetqwgpfigpifv9p213bku": {
-      "volume_1h_usd": 0.15,
+      "volume_1h_usd": 0.35,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 362.0,
-      "updated_at": "2026-12-04T03:04:31.203341+00:00"
+      "liquidity_usd": 360.16,
+      "updated_at": "2026-12-04T13:47:22.728505+00:00"
     },
     "5tp2ap4uyde6232zn3nbvitb2i8k1cdjzgr47cdd4ywi": {
       "volume_1h_usd": 3253.12,
@@ -12797,18 +12699,18 @@
       "updated_at": "2026-11-04T16:48:50.919656+00:00"
     },
     "35d3jmscgvtnqhp7fhprsu9ifebqhgjtjz3iuhutfjic": {
+      "volume_1h_usd": 3.79,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 143.32,
+      "updated_at": "2026-12-04T13:47:24.399457+00:00"
+    },
+    "2vbvhpphhky57zrjabaadg67dgie77ebypbshxtlwcct": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 151.21,
-      "updated_at": "2026-12-03T01:58:25.308040+00:00"
-    },
-    "2vbvhpphhky57zrjabaadg67dgie77ebypbshxtlwcct": {
-      "volume_1h_usd": 0.33,
-      "volume_5m_usd": 0.0,
-      "transactions_5m": 0,
-      "liquidity_usd": 122.39,
-      "updated_at": "2026-12-04T03:04:32.124011+00:00"
+      "liquidity_usd": 120.18,
+      "updated_at": "2026-12-04T13:47:25.239474+00:00"
     },
     "gyrcae6fgkq1p6rtszmyrnov9ebym8h4slzj59gbb7kb": {
       "volume_1h_usd": 0.0,
@@ -12825,11 +12727,11 @@
       "updated_at": "2026-11-27T19:41:38.209889+00:00"
     },
     "3sy9a1apecsk6febtyww2sjfwa7w4ndfmnzhctlhansq": {
-      "volume_1h_usd": 0.15,
+      "volume_1h_usd": 0.29,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 115.99,
-      "updated_at": "2026-12-04T03:04:32.591191+00:00"
+      "liquidity_usd": 113.43,
+      "updated_at": "2026-12-04T13:47:28.372753+00:00"
     },
     "hxvzypgcuybq8skhpvmqzgravbhmuw17rvqhfa7hfzqu": {
       "volume_1h_usd": 5.56,
@@ -12860,11 +12762,11 @@
       "updated_at": "2026-12-03T01:58:43.454390+00:00"
     },
     "3dwetgq9utyvy6h7vhuc3fbmnbzuukstxlfc3nztou3k": {
-      "volume_1h_usd": 0.23,
+      "volume_1h_usd": 0.03,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 20.29,
-      "updated_at": "2026-12-04T03:04:33.453481+00:00"
+      "liquidity_usd": 20.26,
+      "updated_at": "2026-12-04T13:47:30.374577+00:00"
     },
     "czczt31bjafejvohxyjn2rz19qvycbvydtbro8o9a62j": {
       "volume_1h_usd": 0.0,
@@ -12877,8 +12779,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 16.75,
-      "updated_at": "2026-12-03T01:58:27.916166+00:00"
+      "liquidity_usd": 15.11,
+      "updated_at": "2026-12-04T13:47:31.716542+00:00"
     },
     "hwsmke7bf5q37ug6qymbalnauz62f56ujgvzqkenj5rr": {
       "volume_1h_usd": 2294.08,
@@ -12899,14 +12801,14 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-02T02:52:21.580092+00:00"
+      "updated_at": "2026-12-04T13:48:02.617945+00:00"
     },
     "dzdqdysj5hbd6xnemgpxm7aaeglvkhdlxkppxwjdlcw3": {
       "volume_1h_usd": 0.04,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 11.02,
-      "updated_at": "2026-12-03T01:58:29.257509+00:00"
+      "liquidity_usd": 11.06,
+      "updated_at": "2026-12-04T13:47:38.420315+00:00"
     },
     "66ouz5qdqoaegpeeofzlebxt2cg3ryjxhjvasuatbsjx": {
       "volume_1h_usd": 0.0,
@@ -12941,7 +12843,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:46.425567+00:00"
+      "updated_at": "2026-12-04T13:47:57.462450+00:00"
     },
     "cqjltnc6epxpgchj1dbgk1zyk5fjzmkkheuqacdypc58": {
       "volume_1h_usd": 22.45,
@@ -12968,8 +12870,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 9.52,
-      "updated_at": "2026-12-04T03:04:37.795437+00:00"
+      "liquidity_usd": 9.3,
+      "updated_at": "2026-12-04T13:47:41.710907+00:00"
     },
     "asrhett6gbsvfyev98ikh5wqausb2cistbavurtzj8xf": {
       "volume_1h_usd": 0.0,
@@ -12979,18 +12881,18 @@
       "updated_at": "2026-11-20T15:40:07.470691+00:00"
     },
     "hyywmbtgwovdwsdk4awxbww2xuknwcu7jlkhvhpb7c8v": {
-      "volume_1h_usd": 0.1,
+      "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 29.16,
-      "updated_at": "2026-12-04T03:04:33.248576+00:00"
+      "liquidity_usd": 29.88,
+      "updated_at": "2026-12-04T13:47:30.069228+00:00"
     },
     "cuwbvpaqa9v1gasjfmeszajgbrxqbuk6mefshxixaw6v": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 9.71,
-      "updated_at": "2026-12-04T03:04:37.585330+00:00"
+      "liquidity_usd": 10.03,
+      "updated_at": "2026-12-04T13:47:39.708172+00:00"
     },
     "6grqfv7tvdqdu9n2bfo1wqnbzvjhdu9wxtmxp9kyvcfx": {
       "volume_1h_usd": 60597.09,
@@ -13087,8 +12989,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 4.38,
-      "updated_at": "2026-12-04T03:04:40.532677+00:00"
+      "liquidity_usd": 4.24,
+      "updated_at": "2026-12-04T13:47:47.978838+00:00"
     },
     "e5d1inzulmr8ay15sbhmaa4ayzypauudvxxdihm878bt": {
       "volume_1h_usd": 0.15,
@@ -13108,15 +13010,15 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 4.27,
-      "updated_at": "2026-12-04T03:04:40.749559+00:00"
+      "liquidity_usd": 4.15,
+      "updated_at": "2026-12-04T13:47:48.226217+00:00"
     },
     "aqucqke8j8a7zp8ziowcejf2acqwft4tnpah94dqwber": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:55.586399+00:00"
+      "updated_at": "2026-12-04T13:48:00.402687+00:00"
     },
     "gqcpxxok5apqqkv4lng572dv2g8bxg2wzxw3gkpswpmi": {
       "volume_1h_usd": 88.59,
@@ -13710,8 +13612,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 10.14,
-      "updated_at": "2026-12-04T03:04:36.096952+00:00"
+      "liquidity_usd": 10.25,
+      "updated_at": "2026-12-04T13:47:38.712453+00:00"
     },
     "6qj3bnndimjeqx97n5s1ucpdpvnjv4gxacmxctc5szqf": {
       "volume_1h_usd": 14532.75,
@@ -13920,8 +13822,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 15886.69,
-      "updated_at": "2026-12-03T01:58:15.850427+00:00"
+      "liquidity_usd": 14595.76,
+      "updated_at": "2026-12-04T13:47:13.488070+00:00"
     },
     "97hnb1jvdbzqtqpfkyuhl9xn4mgxjkfchrzgrht51ivp": {
       "volume_1h_usd": 12881.48,
@@ -14393,11 +14295,11 @@
       "updated_at": "2026-11-04T21:34:57.011723+00:00"
     },
     "4sncblsvis7uayvrs4vaamzx73ensa7yxkgemhcxtc2q": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 0.02,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 7616.59,
-      "updated_at": "2026-12-04T03:04:26.222251+00:00"
+      "liquidity_usd": 7215.82,
+      "updated_at": "2026-12-04T13:47:15.336422+00:00"
     },
     "8x51xhcsvcqlwuf3pw4myh76fntfpjdeconehvwdb14e": {
       "volume_1h_usd": 3925.68,
@@ -14725,8 +14627,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 3919.13,
-      "updated_at": "2026-12-04T03:04:27.114380+00:00"
+      "liquidity_usd": 3603.49,
+      "updated_at": "2026-12-04T13:47:16.504466+00:00"
     },
     "5edhxp3xgdaq1llfqlokic1vkyvqsydvar8s3brqwudj": {
       "volume_1h_usd": 0.0,
@@ -15254,11 +15156,11 @@
       "updated_at": "2026-11-05T01:01:51.313160+00:00"
     },
     "bsmazgukjjjktdcsnimi8y4d2gvaxr4awki3qabcgdd4": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 0.05,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 18.01,
-      "updated_at": "2026-12-04T03:04:33.725945+00:00"
+      "liquidity_usd": 17.51,
+      "updated_at": "2026-12-04T13:47:30.641293+00:00"
     },
     "dog3cdswtschvgz1aj9r6ufh7zszv51jtucb3xnpsezq": {
       "volume_1h_usd": 2406.12,
@@ -15450,11 +15352,11 @@
       "updated_at": "2026-11-05T01:28:57.590521+00:00"
     },
     "6rij69caav1svepv8tuizvqrjoa417btzwpd1u9wtfj1": {
-      "volume_1h_usd": 0.03,
+      "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 7.2,
-      "updated_at": "2026-12-04T03:04:39.571454+00:00"
+      "liquidity_usd": 7.15,
+      "updated_at": "2026-12-04T13:47:45.112829+00:00"
     },
     "avvutqkwzjf4rejocamb266r8fs6nmsc4vbvrp3hjctr": {
       "volume_1h_usd": 0.0,
@@ -15520,11 +15422,11 @@
       "updated_at": "2026-11-05T01:56:50.276511+00:00"
     },
     "etspm15qsrtgvmzbphagkls54n3dzdzx2eqrha1lnp9k": {
-      "volume_1h_usd": 0.09,
+      "volume_1h_usd": 0.07,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 14.0,
-      "updated_at": "2026-12-04T03:04:34.598585+00:00"
+      "liquidity_usd": 14.01,
+      "updated_at": "2026-12-04T13:47:32.438889+00:00"
     },
     "39pxegtys41gjmpwm7jqafyaq9aee5aek1zckxtln2mz": {
       "volume_1h_usd": 0.0,
@@ -15894,8 +15796,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 16.27,
-      "updated_at": "2026-12-04T03:04:34.181248+00:00"
+      "liquidity_usd": 16.53,
+      "updated_at": "2026-12-04T13:47:30.908194+00:00"
     },
     "5fy1mhbevbdmvjnkajwpoqqvrnonccarasmzmsgwt3zr": {
       "volume_1h_usd": 2674.26,
@@ -16122,11 +16024,11 @@
       "updated_at": "2026-11-05T06:47:51.107671+00:00"
     },
     "3cfckggv57vnbwwqxuxfzau2glpvzxxfy2tkrt4qgjc5": {
-      "volume_1h_usd": 0.03,
+      "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 8.23,
-      "updated_at": "2026-12-04T03:04:38.850600+00:00"
+      "liquidity_usd": 7.49,
+      "updated_at": "2026-12-04T13:47:44.826952+00:00"
     },
     "5irjqyb79f9ggsswoftpdb1evsoysrqybhxugqfye4ut": {
       "volume_1h_usd": 143.93,
@@ -16244,8 +16146,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 13.94,
-      "updated_at": "2026-12-04T03:04:34.849078+00:00"
+      "liquidity_usd": 13.83,
+      "updated_at": "2026-12-04T13:47:33.033435+00:00"
     },
     "bnvebtx9v2n9kwozkppgp3zdqyf3tty2bd3utplkdqit": {
       "volume_1h_usd": 3230.45,
@@ -16556,18 +16458,18 @@
       "updated_at": "2026-11-13T16:51:32.199994+00:00"
     },
     "6fgw52ukgnhw1kafradu8de78vnfdhne5ijba7yy1nyw": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 0.01,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 4867.02,
-      "updated_at": "2026-12-04T03:04:26.805624+00:00"
+      "liquidity_usd": 4728.98,
+      "updated_at": "2026-12-04T13:47:16.258203+00:00"
     },
     "4ibieekqvifmhq6juyupheyytducrjkqzajmxwxhne1w": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 0.01,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 0.72,
-      "updated_at": "2026-12-04T03:04:41.992309+00:00"
+      "liquidity_usd": 0.71,
+      "updated_at": "2026-12-04T13:47:51.638048+00:00"
     },
     "3yc2jqx8qdv9gjh1tnj2seepuhfwc5qlgc3bvlp6uzbw": {
       "volume_1h_usd": 2.19,
@@ -16665,7 +16567,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 3.78,
-      "updated_at": "2026-12-04T03:04:40.971460+00:00"
+      "updated_at": "2026-12-04T13:47:48.500073+00:00"
     },
     "a5whsnpcceev8uhvl2kv8bk7qnz7gurlnnmhitfjpsaq": {
       "volume_1h_usd": 55.44,
@@ -17022,7 +16924,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 5429.07,
-      "updated_at": "2026-12-04T03:04:26.433074+00:00"
+      "updated_at": "2026-12-04T13:47:15.569631+00:00"
     },
     "atjgg7uuebfsrnh6zhz6famcfvyczsacqfuqczthbqb1": {
       "volume_1h_usd": 27969.76,
@@ -17109,11 +17011,11 @@
       "updated_at": "2026-11-06T02:30:55.622044+00:00"
     },
     "zfpwc4cat16zaezyjhnxki6a3opsmryziiqtsosv9w9": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 0.17,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 184.76,
-      "updated_at": "2026-12-04T03:04:31.667023+00:00"
+      "liquidity_usd": 185.16,
+      "updated_at": "2026-12-04T13:47:24.140938+00:00"
     },
     "7j5pcphnwmpxcdna57s5r2k5dsmwtjpgqmv2tgvetfra": {
       "volume_1h_usd": 0.0,
@@ -17193,11 +17095,11 @@
       "updated_at": "2026-11-07T03:24:52.232966+00:00"
     },
     "78opif5aph7ejy2querac1td6zsfri9gxqhuc3yrmujg": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 0.07,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 16.63,
-      "updated_at": "2026-12-04T03:04:33.975740+00:00"
+      "liquidity_usd": 16.49,
+      "updated_at": "2026-12-04T13:47:31.165015+00:00"
     },
     "j9tx5jq6aqgbi6frxx8gjmor9u4dgz9gezuqgpmjtfd3": {
       "volume_1h_usd": 0.0,
@@ -17987,8 +17889,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 12763.44,
-      "updated_at": "2026-12-04T03:04:25.573612+00:00"
+      "liquidity_usd": 12332.26,
+      "updated_at": "2026-12-04T13:47:14.256941+00:00"
     },
     "9he4spgzhsek72ro8b4t7rgf7bne4uhthqbutvnhgwtj": {
       "volume_1h_usd": 0.0,
@@ -18099,8 +18001,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 8.25,
-      "updated_at": "2026-12-04T03:04:38.637644+00:00"
+      "liquidity_usd": 8.29,
+      "updated_at": "2026-12-04T13:47:44.026564+00:00"
     },
     "481zcfafawfsynz2wa1mk7udv8aawuxelhtguqrw33na": {
       "volume_1h_usd": 69848.87,
@@ -18316,8 +18218,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 18439.38,
-      "updated_at": "2026-11-29T22:55:01.745720+00:00"
+      "liquidity_usd": 17446.4,
+      "updated_at": "2026-12-04T13:47:12.870963+00:00"
     },
     "95q5kb4j9asjwxwweevhtivmxnbwsfofahw4ft6tuovm": {
       "volume_1h_usd": 0.0,
@@ -18477,8 +18379,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 1788.41,
-      "updated_at": "2026-11-08T13:46:59.214675+00:00"
+      "liquidity_usd": 1318.6,
+      "updated_at": "2026-12-04T13:47:20.486451+00:00"
     },
     "2hjp8knt7zmln2mcaqk1h5xdkwftquu3gfj3ocinjdv4": {
       "volume_1h_usd": 1004.86,
@@ -18694,8 +18596,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 145.1,
-      "updated_at": "2026-12-04T03:04:31.869596+00:00"
+      "liquidity_usd": 143.29,
+      "updated_at": "2026-12-04T13:47:24.994662+00:00"
     },
     "f3zuxehzjjxnrvnwa3cpqe8qzkvk4djtmpe7dcqz2ro9": {
       "volume_1h_usd": 0.0,
@@ -18758,7 +18660,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 9741.98,
-      "updated_at": "2026-12-04T03:04:25.785282+00:00"
+      "updated_at": "2026-12-04T13:47:14.794991+00:00"
     },
     "8d2vczqvnwcymfucshk2emttmzbza7ckkcpuzkdao4jr": {
       "volume_1h_usd": 358.8,
@@ -19492,8 +19394,8 @@
       "volume_1h_usd": 0.02,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 2.92,
-      "updated_at": "2026-12-02T02:51:47.703530+00:00"
+      "liquidity_usd": 2.82,
+      "updated_at": "2026-12-04T13:47:48.808560+00:00"
     },
     "2syxyhhq7yfqdgh9t7hhiwfwzbrjc6anzwm2ycrsn4ap": {
       "volume_1h_usd": 0.0,
@@ -20119,11 +20021,11 @@
       "updated_at": "2026-11-29T16:32:08.103826+00:00"
     },
     "45yruxflqpgoaanhzscvchixad6zoc8wa3emh9sudmde": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 0.03,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 4.56,
-      "updated_at": "2026-12-04T03:04:40.325386+00:00"
+      "liquidity_usd": 4.52,
+      "updated_at": "2026-12-04T13:47:47.709711+00:00"
     },
     "9vmcjjvayzmr9s8npnywensbvxjyitr3yp8pqqhjeokw": {
       "volume_1h_usd": 0.0,
@@ -20847,11 +20749,11 @@
       "updated_at": "2026-11-11T11:40:04.285776+00:00"
     },
     "4eu1lrgsx8vfvi26ycjcqfkvhnwwfjvycozygkc5nyz4": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 56.28,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:55.340640+00:00"
+      "updated_at": "2026-12-04T13:48:00.980344+00:00"
     },
     "5isvs31h7hmdggmyuvzmhdsywv7cydd6czjtbqzctlii": {
       "volume_1h_usd": 1655.68,
@@ -22384,7 +22286,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:44.644382+00:00"
+      "updated_at": "2026-12-04T13:47:54.479517+00:00"
     },
     "boa7roneqpru7ugtlfxgzf2vgkdc3rvqjmdcvxqgwqjz": {
       "volume_1h_usd": 2735.73,
@@ -22688,11 +22590,11 @@
       "updated_at": "2026-11-21T23:40:15.710862+00:00"
     },
     "fy6thj1ef75fcse6rw5rygtovddr65sjsmyzgwy8qrag": {
-      "volume_1h_usd": 1.15,
+      "volume_1h_usd": 0.48,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 95261.66,
-      "updated_at": "2026-12-04T03:04:23.861272+00:00"
+      "liquidity_usd": 94786.6,
+      "updated_at": "2026-12-04T13:47:08.869082+00:00"
     },
     "epvwqejcnenvsnyecma2955bgtqjk2ptxuggrvtiffg2": {
       "volume_1h_usd": 0.0,
@@ -23048,8 +22950,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 286611.02,
-      "updated_at": "2026-11-30T15:34:48.835206+00:00"
+      "liquidity_usd": 268186.14,
+      "updated_at": "2026-12-04T13:47:07.537613+00:00"
     },
     "gcqmxlfp1ctqlxlubzjygbg8whdoqavcdwgvheheahxj": {
       "volume_1h_usd": 0.66,
@@ -24470,7 +24372,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-02T02:52:25.043726+00:00"
+      "updated_at": "2026-12-04T13:48:04.671732+00:00"
     },
     "g5dogpncu5wj3sq8e3w54jr9a8pvzmgqjjtmpt6qj59y": {
       "volume_1h_usd": 0.0,
@@ -25226,7 +25128,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:48.338263+00:00"
+      "updated_at": "2026-12-04T13:47:59.611180+00:00"
     },
     "76ltvr8vj5s1ufcki1fq9njrkjzbb4fbutoff8jjhqrn": {
       "volume_1h_usd": 887.86,
@@ -25407,8 +25309,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 1736.2,
-      "updated_at": "2026-11-29T16:32:16.979146+00:00"
+      "liquidity_usd": 1640.54,
+      "updated_at": "2026-12-04T13:47:18.632689+00:00"
     },
     "ru96gh7q4pjegmkbtmvu3ty7bz9ca5rjebc9y1jxxtj": {
       "volume_1h_usd": 0.0,
@@ -26241,7 +26143,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:42.515438+00:00"
+      "updated_at": "2026-12-04T13:47:52.301286+00:00"
     },
     "cqbcptg64ptw2nfsjgxmhu9hhqkyjuq25i1bwqjgrtxq": {
       "volume_1h_usd": 0.0,
@@ -26755,11 +26657,11 @@
       "updated_at": "2026-11-16T17:41:38.096176+00:00"
     },
     "cp6whu9kcj2ixvfu1ozluip7oozxrq3yfjevikinbbkc": {
-      "volume_1h_usd": 9.09,
+      "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:55.116436+00:00"
+      "updated_at": "2026-12-04T13:48:00.133098+00:00"
     },
     "9daj9lvnvbf4yfsi6coonw87jdgnwqsbou2dmdygggfz": {
       "volume_1h_usd": 0.0,
@@ -27626,8 +27528,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 2795.74,
-      "updated_at": "2026-11-25T05:01:06.641298+00:00"
+      "liquidity_usd": 2696.2,
+      "updated_at": "2026-12-04T13:47:17.362486+00:00"
     },
     "75u9yjcymemectcvzq66fvsrn9xtt18kjf8kbyvnkqoy": {
       "volume_1h_usd": 0.0,
@@ -29370,7 +29272,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:45.785751+00:00"
+      "updated_at": "2026-12-04T13:47:56.229261+00:00"
     },
     "h7m4k9ynxcfthkyw2vm1kacvvnfyfwv3p6bhrq7l5ezc": {
       "volume_1h_usd": 4892.9,
@@ -29412,7 +29314,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:46.213656+00:00"
+      "updated_at": "2026-12-04T13:47:56.741869+00:00"
     },
     "2fca5cywcaf1fjfpcrdhbchrlbbbxix8a2jrk52dk2mq": {
       "volume_1h_usd": 0.0,
@@ -29957,8 +29859,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 311.64,
-      "updated_at": "2026-12-04T03:04:31.462232+00:00"
+      "liquidity_usd": 311.17,
+      "updated_at": "2026-12-04T13:47:23.388620+00:00"
     },
     "2j2qnwsfmmqdwxuzep1iutchdfnppweyfmtflyxkeqbj": {
       "volume_1h_usd": 526.7,
@@ -30342,8 +30244,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 15443.87,
-      "updated_at": "2026-12-03T01:58:16.501641+00:00"
+      "liquidity_usd": 14140.47,
+      "updated_at": "2026-12-04T13:47:13.735867+00:00"
     },
     "huhzk67jsxhaig6x4zkb3qf2hklcfbgak2afss5pwmdv": {
       "volume_1h_usd": 0.0,
@@ -30759,11 +30661,11 @@
       "updated_at": "2026-11-22T17:18:06.392870+00:00"
     },
     "4exgqeojlfyhhw7btmqtfltieh5jzk11fhgdaniuckw6": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 0.06,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 31.07,
-      "updated_at": "2026-12-04T03:04:33.042627+00:00"
+      "liquidity_usd": 32.42,
+      "updated_at": "2026-12-04T13:47:29.778135+00:00"
     },
     "ayyqffsusagkwcquaraqsqufdarqapbzt4vxobyn3mwm": {
       "volume_1h_usd": 927.75,
@@ -30832,8 +30734,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 12.4,
-      "updated_at": "2026-12-04T03:04:35.146642+00:00"
+      "liquidity_usd": 12.57,
+      "updated_at": "2026-12-04T13:47:33.342542+00:00"
     },
     "eh3mync4g9nvuivxtu7jj8fspgxjrhozegbd99uow5b": {
       "volume_1h_usd": 1327.21,
@@ -31371,8 +31273,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 1541.09,
-      "updated_at": "2026-12-04T03:04:29.074500+00:00"
+      "liquidity_usd": 1469.14,
+      "updated_at": "2026-12-04T13:47:19.573326+00:00"
     },
     "axqrduklxc3wsmvkmncz8vkox5dx4rvrsgvn1qcsrhds": {
       "volume_1h_usd": 0.0,
@@ -32100,7 +32002,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:56.058541+00:00"
+      "updated_at": "2026-12-04T13:48:01.526922+00:00"
     },
     "4e9wvzapqfy6gnbyszrzsolegbxvqs5zfaqvfvgg3uql": {
       "volume_1h_usd": 3048.49,
@@ -33153,11 +33055,11 @@
       "updated_at": "2026-12-04T03:04:35.636028+00:00"
     },
     "7hgl1tajse4gct6ggepn6hihgtp48tilu8xyyrv1cvr8": {
-      "volume_1h_usd": 0.05,
-      "volume_5m_usd": 0.05,
-      "transactions_5m": 1,
-      "liquidity_usd": 16.1,
-      "updated_at": "2026-12-04T03:04:34.393713+00:00"
+      "volume_1h_usd": 0.03,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 15.66,
+      "updated_at": "2026-12-04T13:47:31.413651+00:00"
     },
     "g7ejvwo3i2rclxdbxe3ua7bu4aiywrt7ubewtsnwza71": {
       "volume_1h_usd": 0.24,
@@ -33380,8 +33282,8 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 2.52,
-      "updated_at": "2026-12-01T06:11:28.359161+00:00"
+      "liquidity_usd": 2.25,
+      "updated_at": "2026-12-04T13:47:49.096650+00:00"
     },
     "8sdbxmtqvz8sq4ntyfcthztonpfybr83mdmjuhzdbpws": {
       "volume_1h_usd": 0.0,
@@ -33395,7 +33297,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:55.830671+00:00"
+      "updated_at": "2026-12-04T13:48:01.263448+00:00"
     },
     "ctciqcrxb5pmev195ccjmi63zgrrc6cu1p7fvcupqpjv": {
       "volume_1h_usd": 0.0,
@@ -33531,25 +33433,25 @@
       "updated_at": "2026-11-27T10:44:24.395929+00:00"
     },
     "9vbjadbwgmwoxqlrmdrukq6z7fhmhn77bivaxfp7ktnb": {
-      "volume_1h_usd": 0.06,
+      "volume_1h_usd": 0.19,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 8.22,
-      "updated_at": "2026-12-04T03:04:39.070533+00:00"
+      "liquidity_usd": 7.77,
+      "updated_at": "2026-12-04T13:47:44.292578+00:00"
     },
     "78u5sjcvqrjhcno9glib8pyzukadxctnqamlneujip8k": {
-      "volume_1h_usd": 0.04,
+      "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 9.31,
-      "updated_at": "2026-12-04T03:04:38.214885+00:00"
+      "liquidity_usd": 9.37,
+      "updated_at": "2026-12-04T13:47:41.424932+00:00"
     },
     "7kjakhpni2qaxrw5onawtg8heiajlhnerehrwbtrbwbn": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 9.32,
-      "updated_at": "2026-12-01T06:11:23.889067+00:00"
+      "liquidity_usd": 8.61,
+      "updated_at": "2026-12-04T13:47:41.994001+00:00"
     },
     "8ccydh1jjtxe44d8herwdcxjhniglxn5xgv2zmr39ojv": {
       "volume_1h_usd": 0.0,
@@ -33615,11 +33517,11 @@
       "updated_at": "2026-11-29T16:32:12.188310+00:00"
     },
     "9qsxzwcuaimzvafkcwnmkkfkf2tzq2dyso4cwl1nszdf": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 20.27,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 3133.02,
-      "updated_at": "2026-12-04T03:04:27.538360+00:00"
+      "liquidity_usd": 2815.95,
+      "updated_at": "2026-12-04T13:47:16.760213+00:00"
     },
     "azfjjxambbxo2dxmflejzuwybychje119t4bvdv9n6et": {
       "volume_1h_usd": 65.56,
@@ -33633,7 +33535,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 363.66,
-      "updated_at": "2026-12-04T03:04:30.861307+00:00"
+      "updated_at": "2026-12-04T13:47:21.962117+00:00"
     },
     "92udfwfgwewuw29dijlrngtnflcgeb4bb1qtqq2xypkt": {
       "volume_1h_usd": 0.0,
@@ -33731,7 +33633,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:45.563890+00:00"
+      "updated_at": "2026-12-04T13:47:55.971327+00:00"
     },
     "hxhctsvea2gwmwwvbpwjbekddqkuohypzrcm9mvkt5a7": {
       "volume_1h_usd": 40255.67,
@@ -34385,11 +34287,11 @@
       "updated_at": "2026-11-29T07:35:34.035653+00:00"
     },
     "88tyhunpmtstedd2nsatw1mhvdcvadzsdogatsdxsafx": {
-      "volume_1h_usd": 0.01,
+      "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 0.86,
-      "updated_at": "2026-12-04T03:04:41.670561+00:00"
+      "liquidity_usd": 0.75,
+      "updated_at": "2026-12-04T13:47:51.386722+00:00"
     },
     "j9kzvhd8nuyyrtbhlcjtvdsmizdszun8txajk7ngzmt6": {
       "volume_1h_usd": 0.0,
@@ -34746,7 +34648,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:46.008625+00:00"
+      "updated_at": "2026-12-04T13:47:56.471854+00:00"
     },
     "fmxuk26wta9gy478yw3ysyu84doba7jchnfrfkxrxnj6": {
       "volume_1h_usd": 0.0,
@@ -35512,11 +35414,11 @@
       "updated_at": "2026-12-02T02:51:44.171303+00:00"
     },
     "973ovqtsaoz5ifhkuqrkrk71uwi2ptckvpoxuhxs9fkg": {
-      "volume_1h_usd": 0.02,
-      "volume_5m_usd": 0.02,
-      "transactions_5m": 2,
-      "liquidity_usd": 6.23,
-      "updated_at": "2026-12-04T03:04:39.802031+00:00"
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 6.06,
+      "updated_at": "2026-12-04T13:47:46.185415+00:00"
     },
     "6nlzbevlrtab3xoqda9a7h1c6jrobghub1wpcg7sfmwz": {
       "volume_1h_usd": 0.0,
@@ -35530,7 +35432,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:43.284677+00:00"
+      "updated_at": "2026-12-04T13:47:53.087512+00:00"
     },
     "6vsy6eenw8kgap7exw92ljtun4dizb64ew4zqaz158ey": {
       "volume_1h_usd": 0.0,
@@ -35859,7 +35761,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 1328.68,
-      "updated_at": "2026-12-04T03:04:29.488743+00:00"
+      "updated_at": "2026-12-04T13:47:20.225029+00:00"
     },
     "7tgdxvmstwvzhlbag3blcr5bqyk7bkf3yxywp8h46fyo": {
       "volume_1h_usd": 0.0,
@@ -35879,22 +35781,22 @@
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 41.04,
-      "updated_at": "2026-12-04T03:04:32.795451+00:00"
+      "liquidity_usd": 40.89,
+      "updated_at": "2026-12-04T13:47:29.501561+00:00"
     },
     "drwtqhnrzcnjtl4dkobyg4b3pazdnxpaeb4y5fb1gcjn": {
-      "volume_1h_usd": 0.21,
-      "volume_5m_usd": 0.03,
-      "transactions_5m": 1,
-      "liquidity_usd": 9.43,
-      "updated_at": "2026-12-04T03:04:38.002638+00:00"
-    },
-    "df5vucj6hzibdymsqhr9bfwjykjyqwqopowflsrxbp67": {
-      "volume_1h_usd": 0.37,
+      "volume_1h_usd": 0.57,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 6.06,
-      "updated_at": "2026-12-04T03:04:40.018573+00:00"
+      "liquidity_usd": 10.07,
+      "updated_at": "2026-12-04T13:47:39.423466+00:00"
+    },
+    "df5vucj6hzibdymsqhr9bfwjykjyqwqopowflsrxbp67": {
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 5.63,
+      "updated_at": "2026-12-04T13:47:47.440454+00:00"
     },
     "hgf8g86hjvzhhc1jsgmdzhjohbmw38guqxwynqfl16q5": {
       "volume_1h_usd": 0.0,
@@ -35908,7 +35810,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 1.43,
-      "updated_at": "2026-12-04T03:04:41.471669+00:00"
+      "updated_at": "2026-12-04T13:47:49.375106+00:00"
     },
     "7zsfy8gqltpehcznahnchukkdwvv8sad8shjxohdoyd6": {
       "volume_1h_usd": 0.0,
@@ -36069,14 +35971,14 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:47.149840+00:00"
+      "updated_at": "2026-12-04T13:47:58.308659+00:00"
     },
     "9mfmmhbtyyntyspkpy37vdmwgptgwlvntyeguwajnhu2": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:47.933084+00:00"
+      "updated_at": "2026-12-04T13:47:59.071472+00:00"
     },
     "4f8q24tps76xykaqvagpaesenmyepavfaegppz4bgz7e": {
       "volume_1h_usd": 0.0,
@@ -36254,11 +36156,11 @@
       "updated_at": "2026-12-02T02:52:25.807672+00:00"
     },
     "hcs955b63wnu8z5hvryzz82sxcvqei2xpsbk4pntjvy5": {
-      "volume_1h_usd": 29.51,
+      "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 2193.94,
-      "updated_at": "2026-12-04T03:04:27.941480+00:00"
+      "liquidity_usd": 2175.24,
+      "updated_at": "2026-12-04T13:47:18.000853+00:00"
     },
     "s8jbuzdx63s4jmbrzef15zc8wk2yvzqe22equftuuqn": {
       "volume_1h_usd": 0.0,
@@ -36461,7 +36363,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:56.282115+00:00"
+      "updated_at": "2026-12-04T13:48:04.420937+00:00"
     },
     "6rpyxkvixhs3hmmh9blafd6wmnh3oqqe1c7l53iqvni1": {
       "volume_1h_usd": 0.0,
@@ -36492,11 +36394,11 @@
       "updated_at": "2026-12-03T01:58:52.148354+00:00"
     },
     "hcnmuwdt3bflaqsybbkaw7rn72kgh1pd6unjxyjgiqjn": {
-      "volume_1h_usd": 49706.14,
-      "volume_5m_usd": 6168.83,
-      "transactions_5m": 666,
-      "liquidity_usd": 120789.48,
-      "updated_at": "2026-12-04T03:04:23.660736+00:00"
+      "volume_1h_usd": 56662.02,
+      "volume_5m_usd": 4422.01,
+      "transactions_5m": 586,
+      "liquidity_usd": 94350.73,
+      "updated_at": "2026-12-04T13:47:09.056610+00:00"
     },
     "e2gets6vptxew7bzcatqtbvaufnjeaftysutlwmupe4m": {
       "volume_1h_usd": 0.0,
@@ -36510,168 +36412,168 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 2655.96,
-      "updated_at": "2026-12-04T03:04:27.753583+00:00"
+      "updated_at": "2026-12-04T13:47:17.739576+00:00"
     },
     "dlzs1xwerxdsuy1yxkvdkgclasumdv3laqfu7ljgcumr": {
-      "volume_1h_usd": 0.64,
-      "volume_5m_usd": 0.0,
-      "transactions_5m": 0,
-      "liquidity_usd": 10.37,
-      "updated_at": "2026-12-04T03:04:35.384999+00:00"
+      "volume_1h_usd": 1.03,
+      "volume_5m_usd": 0.05,
+      "transactions_5m": 1,
+      "liquidity_usd": 14.08,
+      "updated_at": "2026-12-04T13:47:32.192139+00:00"
     },
     "dexrxweqjuevmkmyafz1crqqyrhfpr7g18xcknrqetdk": {
-      "volume_1h_usd": 0.39,
+      "volume_1h_usd": 0.03,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 10.3,
-      "updated_at": "2026-12-04T03:04:35.841393+00:00"
+      "liquidity_usd": 9.96,
+      "updated_at": "2026-12-04T13:47:39.961466+00:00"
     },
     "dotnkohnxjuipgv9nqjhrxbnhqk5apnrc97ibkxq3s43": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 10.14,
-      "updated_at": "2026-12-04T03:04:36.345215+00:00"
+      "liquidity_usd": 10.11,
+      "updated_at": "2026-12-04T13:47:39.165829+00:00"
     },
     "gsvbtcgckfiyktpaiw6gjoqsd4yja4jkvnwrpxqq6mpr": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 10.06,
-      "updated_at": "2026-12-04T03:04:36.593294+00:00"
+      "liquidity_usd": 9.43,
+      "updated_at": "2026-12-04T13:47:41.027302+00:00"
     },
     "gd2gug3desutlevpjyu7gsinv4nhhbhzjvygjp5irfe7": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 0.43,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 9.99,
-      "updated_at": "2026-12-04T03:04:36.797711+00:00"
+      "liquidity_usd": 9.65,
+      "updated_at": "2026-12-04T13:47:40.770527+00:00"
     },
     "dvyndqvp6rehn6rwg2g8kcmwafj8ynaprkijj95haxcr": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 9.97,
-      "updated_at": "2026-12-04T03:04:37.081364+00:00"
+      "liquidity_usd": 9.76,
+      "updated_at": "2026-12-04T13:47:40.524036+00:00"
     },
     "a9cipyue1uihucsqkp5mjtbc7jg1tjotgbtre4dwqckm": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 9.9,
-      "updated_at": "2026-12-04T03:04:37.295263+00:00"
+      "liquidity_usd": 9.95,
+      "updated_at": "2026-12-04T13:47:40.255316+00:00"
     },
     "d56be5wn8jhdcusfbjr4pjtargd3q3mka32wcgxebm8j": {
-      "volume_1h_usd": 1.51,
-      "volume_5m_usd": 0.41,
-      "transactions_5m": 7,
-      "liquidity_usd": 9.06,
-      "updated_at": "2026-12-04T03:04:38.428433+00:00"
+      "volume_1h_usd": 0.31,
+      "volume_5m_usd": 0.08,
+      "transactions_5m": 2,
+      "liquidity_usd": 6.39,
+      "updated_at": "2026-12-04T13:47:45.376349+00:00"
     },
     "f96bspjjf1kxxai5mtfacpqmwwy2zupie3hvyvfuq4in": {
       "volume_1h_usd": 0.12,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
-      "liquidity_usd": 7.62,
-      "updated_at": "2026-12-04T03:04:39.358015+00:00"
+      "liquidity_usd": 7.7,
+      "updated_at": "2026-12-04T13:47:44.565932+00:00"
     },
     "6mnquajgfwchntwvpmeeaalfhfsbxmmdofslcrsavdyy": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:42.197704+00:00"
+      "updated_at": "2026-12-04T13:47:51.984099+00:00"
     },
     "aidcbz7jfsjt6ka1oh6fpcc4u3ghck29xfisxknrdswq": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:42.737647+00:00"
+      "updated_at": "2026-12-04T13:47:52.573397+00:00"
     },
     "6cet6vspgthgo2twtg5dt45vhkazhhairdwy4wcet38y": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:42.989268+00:00"
+      "updated_at": "2026-12-04T13:47:52.833727+00:00"
     },
     "7jjxqtm6w72yhsxc5kcub7wz2lfrpp1rph5cwcleiufg": {
-      "volume_1h_usd": 0.0,
+      "volume_1h_usd": 0.96,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:43.954234+00:00"
+      "updated_at": "2026-12-04T13:47:54.199049+00:00"
     },
     "69hssgcc7orclx4z3juykmkfds5j92uraglex992hxrx": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:44.211092+00:00"
+      "updated_at": "2026-12-04T13:47:53.406321+00:00"
     },
     "ant355sqz3mxxt4i8iteyjtgrzbejh2pheyw9jo47qfe": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:44.428190+00:00"
+      "updated_at": "2026-12-04T13:47:53.684513+00:00"
     },
     "86g9bvlz5wg5k84k7hzrx87bqz8qfn7mbgqf6kutqg61": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:44.851193+00:00"
+      "updated_at": "2026-12-04T13:47:54.967452+00:00"
     },
     "97whp3nuzbpmfg7kgnntegdfjbrsrcxhrqvipakbgmyq": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:45.101039+00:00"
+      "updated_at": "2026-12-04T13:47:55.239375+00:00"
     },
     "wzskbwm4dayxvjk1ac5mjudpzgk6cjcrbgsclpkrax6": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:45.301333+00:00"
+      "updated_at": "2026-12-04T13:47:55.480901+00:00"
     },
     "a7drvbfio8k55kfs8fjshk4vbdlisxkpfqwcytayeb8t": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:46.730276+00:00"
+      "updated_at": "2026-12-04T13:47:57.801124+00:00"
     },
     "h8cats5av82q4lr1v5px8rh1npe3p58ejo7gpmmglxqc": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:46.945678+00:00"
+      "updated_at": "2026-12-04T13:47:58.046981+00:00"
     },
     "7f1rwfinqqpfpweap7laxh9d4nx5ceouhrcd8aitgwml": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:47.381822+00:00"
+      "updated_at": "2026-12-04T13:47:58.563601+00:00"
     },
     "aouuwb7f9wpshhtpvjp7ublbvusgq68clcbft3esrgqv": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:47.729650+00:00"
+      "updated_at": "2026-12-04T13:47:58.806426+00:00"
     },
     "4sagrz4xly3lfccuefnhde3qgurebfnveewoxpkgsie7": {
       "volume_1h_usd": 0.0,
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:48.135176+00:00"
+      "updated_at": "2026-12-04T13:47:59.359532+00:00"
     },
     "cbxc6prvdduij2kcr9aafy4jofezri5kvwsigqtvmfyq": {
       "volume_1h_usd": 0.0,
@@ -36783,7 +36685,7 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:52.240762+00:00"
+      "updated_at": "2026-12-04T13:47:59.886357+00:00"
     },
     "8ezqdcinvxdbgrvd3ab2gwfitjegerxp8174rqagdxco": {
       "volume_1h_usd": 0.0,
@@ -36874,7 +36776,105 @@
       "volume_5m_usd": 0.0,
       "transactions_5m": 0,
       "liquidity_usd": 0.0,
-      "updated_at": "2026-12-04T03:04:56.956771+00:00"
+      "updated_at": "2026-12-04T13:48:05.284564+00:00"
+    },
+    "4rfq622vrfzpevvunfkzr7aw4wcovxd9u5kuquu9whtm": {
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 10277.37,
+      "updated_at": "2026-12-04T13:47:14.522323+00:00"
+    },
+    "hw51f5ejlbuabhcdh9x7ptys9qrwygbuzsuszpozdltd": {
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 1519.5,
+      "updated_at": "2026-12-04T13:47:18.899450+00:00"
+    },
+    "7rpn9xhp66fpw3z3hzsps3utq9k8z7umymgpnvhurkr7": {
+      "volume_1h_usd": 0.47,
+      "volume_5m_usd": 0.31,
+      "transactions_5m": 2,
+      "liquidity_usd": 98.99,
+      "updated_at": "2026-12-04T13:47:28.624220+00:00"
+    },
+    "5tdt4qdaxcb8q6272vnszkbviabs38ngmmgkt27weu51": {
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 0.0,
+      "updated_at": "2026-12-04T13:47:53.946216+00:00"
+    },
+    "4e6uwvv7epr2w6hl5t8czp49lxacznywuu8jpedq9myc": {
+      "volume_1h_usd": 6.84,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 0.0,
+      "updated_at": "2026-12-04T13:47:54.718902+00:00"
+    },
+    "f14jdhh9wx1vesebvj4fmkhq5gfzgvkbvfbavnl6fhf3": {
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 0.0,
+      "updated_at": "2026-12-04T13:47:55.716372+00:00"
+    },
+    "2pazm1ztbbzwngedru3jcctq2eevbsalzuft8e6ljrfb": {
+      "volume_1h_usd": 2.06,
+      "volume_5m_usd": 0.19,
+      "transactions_5m": 1,
+      "liquidity_usd": 0.0,
+      "updated_at": "2026-12-04T13:48:00.685653+00:00"
+    },
+    "7bwboapfnwrltwq2bkba14qiczijqbz143gqvff2yi6j": {
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 0.0,
+      "updated_at": "2026-12-04T13:48:01.784155+00:00"
+    },
+    "8kj2u2wrjmmpjshzukfrmazcp6ucvx3gnenqc673sp2c": {
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 0.0,
+      "updated_at": "2026-12-04T13:48:02.060261+00:00"
+    },
+    "bf5patoypktskcrvqbb5z1yta5alx5wnjsazeakcdi7f": {
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 0.0,
+      "updated_at": "2026-12-04T13:48:02.362913+00:00"
+    },
+    "hoakfugihcckwjj645zkhfsgky6mbpyz74bbawczjxyp": {
+      "volume_1h_usd": 6.62,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 0.0,
+      "updated_at": "2026-12-04T13:48:02.912932+00:00"
+    },
+    "aktpsb8777ua3azqxsrvdqhfosehcofowxhwzdk312t3": {
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 0.0,
+      "updated_at": "2026-12-04T13:48:03.344977+00:00"
+    },
+    "dkvuqtgm6jjys1ckpd9kbzln3s6rpbanuw61ca3c4qwj": {
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 0.0,
+      "updated_at": "2026-12-04T13:48:03.585409+00:00"
+    },
+    "cnkmmu86k24yl3zjxv5omrqusksgchdaqpycv9jbmvyz": {
+      "volume_1h_usd": 0.0,
+      "volume_5m_usd": 0.0,
+      "transactions_5m": 0,
+      "liquidity_usd": 0.0,
+      "updated_at": "2026-12-04T13:48:04.152418+00:00"
     }
   },
   "alert_history": {
